@@ -1,14 +1,18 @@
 # Estro: test version
 
+## [⬇ Download Estro 0.3.2 for Mac](https://github.com/AkifRashid/estro-testing/releases/download/v0.3.2/Estro-0.3.2.dmg)
+
+561 MB, for Macs with an Apple chip. Then follow [Install](#install).
+
 Estro is a Mac app that turns a photo and a few words into on-brand social posts you can edit. Give it a brand, drop in a photo, type the words, and choose from three designs. Then move, change or replace anything.
 
 ![Three designs to choose from in Estro](estro.jpg)
 
 This is an early test version. Please keep it to yourself.
 
-## Download
+## Before you download
 
-**[Download the latest version](../../releases/latest)**: under **Assets**, choose the file ending in **.dmg**.
+Stay signed in to GitHub, or the download link shows a "not found" page. Older versions and what changed are under [Releases](../../releases); there, take the file ending in **.dmg** and ignore "Source code".
 
 You need:
 - a Mac with an Apple chip (M1 or newer). It does not run on Intel Macs
