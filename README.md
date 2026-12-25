@@ -1,2 +1,77 @@
-# estro-testing
-Estro test versions: download, get started, report problems. Private, by invitation.
+# Estro: test version
+
+Estro is a Mac app that turns a photo and a few words into on-brand social posts you can edit. Give it a brand, drop in a photo, type the words, and choose from three designs. Then move, change or replace anything.
+
+![Three designs to choose from in Estro](estro.jpg)
+
+This is an early test version. Please keep it to yourself.
+
+## Download
+
+**[Download the latest version](../../releases/latest)**: under **Assets**, choose the file ending in **.dmg**.
+
+You need:
+- a Mac with an Apple chip (M1 or newer). It does not run on Intel Macs
+- macOS 14 or newer
+- 16 GB of memory for the built-in AI. With less, Estro may fall back to quick layouts
+
+## Install
+
+1. Open the DMG and drag Estro onto **Applications**.
+2. Open Estro. macOS will say it cannot check the app, because this test version is not registered with Apple. Press **Done**.
+3. Open **System Settings**, then **Privacy & Security**. Scroll down and press **Open Anyway** beside Estro.
+
+You only do this once. Only do it for a copy you downloaded from this page.
+
+## Choose an AI
+
+Estro asks when it first opens. You can change it at any time in **Settings**.
+
+If you already use **Claude**, connecting it gives the best designs we have seen so far. If you have LM Studio or Ollama, use a model you already have.
+
+| AI | What you need | Where your photo and words go |
+|---|---|---|
+| **Claude**, with your own plan | The Claude app or Claude Code on this Mac. [Set it up](#use-estro-from-claude) | They are sent to Anthropic, under your account |
+| **Built in** | One download of about 3.4 GB, inside Estro | They stay on your Mac |
+| **LM Studio** or **Ollama** | The app, running, with a model that can see pictures | They stay on your Mac |
+| **Your own API key** (Claude, ChatGPT or Gemini) | A key from that company, which charges you for use | They are sent to that company |
+| **None** | Nothing | They stay on your Mac. You get quick layouts |
+
+### Use Estro from Claude
+
+1. In Estro, open **Settings**, then **Claude**, and press **Add to Claude**.
+2. The Claude app opens. Press **Install**.
+3. In Claude, ask for a post: "Make a post with my brand in Estro. The words are …"
+4. The first time, Estro asks whether Claude may use it. Press **Allow**.
+
+Claude reads your brand's guide and approved posts, designs the post, looks at the result and saves it in Estro, where you can edit it. It can also change a post, and undo its change. It cannot delete anything. To use a photo, ask Claude to add one and choose it in the window that opens.
+
+If **Add to Claude** does nothing: in the Claude app, open **Settings**, **Extensions**, **Advanced settings**, **Install Extension…** and choose `Estro.mcpb`. To find it, right-click Estro in Applications, choose **Show Package Contents**, then **Contents**, **Resources**, **claude**. For Claude Code, the command to run is in Estro's settings.
+
+### LM Studio and Ollama
+
+Open the app, download a model that can see pictures if you have none, then choose it in Estro's **Settings**. Qwen 3.5 in 4B or 9B is what we test with; 9B needs about 6 GB of free memory.
+
+## What to try
+
+1. Set up your own brand: by hand, or from a brand guide.
+2. Make a post from a photo and two short lines.
+3. Ask for changes in your own words, such as "move the text to the bottom" or "make the headline smaller".
+4. Change things by hand, then export.
+5. If your brand recolours its photos, use one with a person in it. The person should keep their natural colours.
+6. Press **More looks**. Are they really different from each other?
+
+## Tell us what happened
+
+1. In Estro, open **Settings** and press **Save a report**.
+2. Open the [Issues](../../issues) tab here and press **New issue**.
+3. Say what you did, what you expected and what happened. Add the report and a screenshot.
+
+**What is in a report:** your Mac's model, memory and macOS version, which AI ran, errors, and **the words and instructions you typed**. It has no photos, passwords or keys. Everyone invited to this page can see what you post, so leave the report out if your words are private. Estro never sends anything by itself.
+
+## Known problems
+
+- **A model will not load in LM Studio.** Close other apps, or choose a smaller model. On Macs with 16 GB, LM Studio's newer *oMLX* engine may refuse a 9B model: in LM Studio's settings, under **Runtime**, choose the *LM Studio MLX* engine instead.
+- Designs from local AI can still look plain, and cut-out edges can be rough.
+- The AI needs 10 to 30 seconds for the first design.
+- Your own API key and the **Install** step in the Claude app have had little testing. Tell us how they go.
