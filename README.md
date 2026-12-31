@@ -1,18 +1,20 @@
-# Estro: test version
+# Estro
 
-## [⬇ Download Estro 0.3.2 for Mac](https://github.com/AkifRashid/estro-testing/releases/download/v0.3.2/Estro-0.3.2.dmg)
+## [⬇ Download Estro 0.4.3 for Mac](https://github.com/AkifRashid/estro-testing/releases/download/v0.4.3/Estro-0.4.3.dmg)
 
-561 MB, for Macs with an Apple chip. Then follow [Install](#install).
+592 MB, for Macs with an Apple chip. Then follow [Install](#install).
 
-Estro is a Mac app that turns a photo and a few words into on-brand social posts you can edit. Give it a brand, drop in a photo, type the words, and choose from three designs. Then move, change or replace anything.
+Estro is a Mac app that turns a photo and a few words into on-brand social posts you can edit. Give it a brand, drop in a photo, type the words, and choose from three designs. Then move, change or replace anything. It runs on your Mac, with no account.
+
+Estro is made by [OppStrat](https://oppstrat.com).
 
 ![Three designs to choose from in Estro](estro.jpg)
 
-This is an early test version. Please keep it to yourself.
+This is an early test version. Expect rough edges, and please [tell us](#tell-us-what-happened) about them.
 
 ## Before you download
 
-Stay signed in to GitHub, or the download link shows a "not found" page. Older versions and what changed are under [Releases](../../releases); there, take the file ending in **.dmg** and ignore "Source code".
+What changed in each version is under [Releases](../../releases). There, take the file ending in **.dmg**; "Source code" holds only this page.
 
 You need:
 - a Mac with an Apple chip (M1 or newer). It does not run on Intel Macs
@@ -29,7 +31,7 @@ You only do this once. Only do it for a copy you downloaded from this page.
 
 ## Choose an AI
 
-Estro asks when it first opens. You can change it at any time in **Settings**.
+Estro offers this when it first opens. Press **Not now** to start without AI; you can turn it on at any time in **Settings**.
 
 If you already use **Claude**, connecting it gives the best designs we have seen so far. If you have LM Studio or Ollama, use a model you already have.
 
@@ -58,7 +60,7 @@ Open the app, download a model that can see pictures if you have none, then choo
 
 ## What to try
 
-1. Set up your own brand: by hand, or from a brand guide.
+1. Set up your own brand, by hand or from a brand guide, or start with one of the five that come with Estro.
 2. Make a post from a photo and two short lines.
 3. Ask for changes in your own words, such as "move the text to the bottom" or "make the headline smaller".
 4. Change things by hand, then export.
@@ -71,11 +73,19 @@ Open the app, download a model that can see pictures if you have none, then choo
 2. Open the [Issues](../../issues) tab here and press **New issue**.
 3. Say what you did, what you expected and what happened. Add the report and a screenshot.
 
-**What is in a report:** your Mac's model, memory and macOS version, which AI ran, errors, and **the words and instructions you typed**. It has no photos, passwords or keys. Everyone invited to this page can see what you post, so leave the report out if your words are private. Estro never sends anything by itself.
+**What is in a report:** your Mac's model, memory and macOS version, which AI ran, errors, and **the words and instructions you typed**. It has no photos, passwords or keys. This page is public, so leave the report out if your words are private.
+
+## Privacy
+
+Your words, photos and brands stay on your Mac unless you choose an online AI. Estro asks once whether it may share anonymous usage, such as which layouts people keep. It sends nothing unless you say yes, and you can change your mind in **Settings**. Read the [privacy policy](PRIVACY.md).
 
 ## Known problems
 
 - **A model will not load in LM Studio.** Close other apps, or choose a smaller model. On Macs with 16 GB, LM Studio's newer *oMLX* engine may refuse a 9B model: in LM Studio's settings, under **Runtime**, choose the *LM Studio MLX* engine instead.
 - Designs from local AI can still look plain, and cut-out edges can be rough.
-- The AI needs 10 to 30 seconds for the first design.
+- The first design after opening takes longer, while the AI loads.
 - Your own API key and the **Install** step in the Claude app have had little testing. Tell us how they go.
+
+---
+
+Estro, OppStrat and Ash & Ache are names and marks of their owners. The parts made by others, with their licences, are listed inside the app, in `LICENCES.md`. Estro is not made or endorsed by Anthropic, OpenAI, Google, LM Studio or Ollama.
